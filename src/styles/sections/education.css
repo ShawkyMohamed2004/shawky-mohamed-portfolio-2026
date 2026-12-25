@@ -1,0 +1,189 @@
+/* ============================================
+   SECTION - EDUCATION & SHARED TIMELINE (Mobile-First)
+   ============================================ */
+
+.education-timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.education-timeline .timeline-item {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+/* Shared Timeline Marker */
+.timeline-marker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.timeline-dot {
+  width: 20px;
+  height: 20px;
+  background: var(--accent-color);
+  border-radius: 50%;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 0 0 4px rgba(var(--accent-rgb), 0.16),
+    0 0 14px rgba(var(--accent-rgb), 0.3);
+  flex-shrink: 0;
+}
+
+.timeline-dot::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 8px;
+  height: 8px;
+  background: var(--on-accent);
+  opacity: 0.75;
+  border-radius: 50%;
+}
+
+.timeline-line {
+  width: 2px;
+  flex: 1;
+  min-height: 80px;
+  background: linear-gradient(
+    180deg,
+    rgba(var(--accent-rgb), 0.55) 0%,
+    rgba(var(--accent-rgb), 0.2) 55%,
+    transparent 100%
+  );
+  margin-top: 10px;
+}
+
+/* Shared Timeline Card */
+.timeline-card {
+  background: var(--surface-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--card-radius);
+  padding: clamp(20px, 4vw, 36px);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+  position: relative;
+}
+
+.timeline-card:hover {
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(var(--accent-rgb), 0.45);
+  transform: translateY(-3px);
+}
+
+.timeline-header {
+  margin-bottom: 10px;
+}
+
+.timeline-date {
+  font-size: 14px;
+  color: var(--accent-color);
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.timeline-title {
+  font-size: clamp(1.15rem, 3vw, 1.55rem);
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+.edu-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.edu-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 40px;
+  padding: 7px 14px;
+  background: var(--glass-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  transition: all 0.25s ease;
+}
+
+.edu-pill-link:hover {
+  border-color: rgba(var(--accent-rgb), 0.6);
+  color: var(--text-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(var(--accent-rgb), 0.16);
+}
+
+.edu-pill-logo {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.edu-pill-arrow {
+  font-size: 11px;
+  color: var(--accent-color);
+}
+
+.edu-pill.location i {
+  color: #ef4444;
+}
+
+.timeline-description {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.edu-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.edu-tag {
+  padding: 6px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  transition: all 0.25s ease;
+}
+
+.edu-tag:hover {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+  background: rgba(var(--accent-rgb), 0.08);
+}
+
+.edu-tag.more {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .education-timeline .timeline-item {
+    grid-template-columns: 44px 1fr;
+    gap: 28px;
+  }
+
+  .timeline-dot {
+    width: 24px;
+    height: 24px;
+  }
+}
+

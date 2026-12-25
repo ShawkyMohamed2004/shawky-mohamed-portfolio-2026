@@ -1,0 +1,17 @@
+{
+  "name": "shawky-mohamed-portfolio",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Shawky Mohamed - Flutter Developer Portfolio (Vite + Modular ES Architecture)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5",
+    "vite": "^6.0.0"
+  }
+}
+

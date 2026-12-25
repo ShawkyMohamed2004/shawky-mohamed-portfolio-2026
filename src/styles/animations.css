@@ -1,0 +1,99 @@
+/* ============================================
+   KEYFRAMES & MOTION SAFETY
+   ============================================ */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gradientShift {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  33% {
+    transform: translate(40px, -40px) scale(1.08);
+    opacity: 0.85;
+  }
+  66% {
+    transform: translate(-40px, 40px) scale(0.94);
+    opacity: 1;
+  }
+}
+
+@keyframes toggleBounce {
+  0%, 86%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  91% {
+    transform: translateY(-6px) scale(1.04);
+  }
+  96% {
+    transform: translateY(-2px) scale(1.01);
+  }
+}
+
+@keyframes downloadBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(3px);
+  }
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes floatIcon {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes neonPulse {
+  0%, 100% {
+    box-shadow: 0 4px 16px rgba(var(--accent-rgb), 0.25),
+      0 0 18px rgba(var(--accent-rgb), 0.16);
+  }
+  50% {
+    box-shadow: 0 4px 22px rgba(var(--accent-rgb), 0.42),
+      0 0 28px rgba(var(--accent-rgb), 0.26);
+  }
+}
+
+@keyframes trailFade {
+  from {
+    opacity: 0.8;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.2);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
